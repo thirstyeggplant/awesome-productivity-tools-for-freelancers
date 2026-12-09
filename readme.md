@@ -32,6 +32,7 @@ One person's business needs little: a way to agree, a way to track, a way to bil
 - [Invoice Ninja](https://invoiceninja.com) - Open-source invoicing, free for a few clients or on your own server.
 - [FreshBooks](https://www.freshbooks.com) - Invoicing and accounting made for the self-employed.
 - [Xero](https://www.xero.com) - Full accounting once the business grows.
+- [Doc Tool Shed](https://doctoolshed.com/invoice/) - Free invoice template with line-item totals, a live preview, and Word or PDF export without an account.
 
 ## Contracts and signatures
 
